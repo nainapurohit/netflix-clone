@@ -1,0 +1,195 @@
+body {
+	color: white;
+	background-color: black;
+	font-family: sans-serif;
+}
+.hero-section {
+	height: 100vh;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	background-image:
+		linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.93)),
+		url(./images/hero.jpg);
+	background-size: cover;
+	background-position: center;
+}
+
+/*------------ Navbar------------ */
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-left: 9vw;
+	padding-right: 9vw;
+}
+
+.logo {
+	height: 75px;
+}
+
+.nav-buttons {
+	display: flex;
+	height: max-content;
+	margin: 10px;
+	padding: 10px;
+}
+
+.buttons {
+	color: white;
+	font-size: 16px;
+	padding-left: 15px;
+	padding-right: 15px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	margin: 10px;
+	border-radius: 5px;
+}
+
+#language-Button {
+	background-color: black;
+	border: 0.5px solid white;
+}
+
+.sign-in {
+	background-color: red;
+	border: none;
+}
+
+/* ----------Hero Section---------- */
+.hero {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+#hero-heading {
+	font-size: 60px;
+	font-weight: 700;
+	text-align: center;
+	height: max-content;
+}
+
+#hero-description {
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.form {
+	display: flex;
+}
+
+.email-form {
+	background-color: rgba(0, 0, 0, 0.33);
+	color: white;
+	font-size: 18px;
+	padding: 8px;
+	width: 20vw;
+	border: 1px solid white;
+	border-radius: 5px;
+	margin: 10px;
+}
+
+.get-started-button {
+	background-color: red;
+	color: white;
+	font-size: 18px;
+	padding: 8px;
+	border: none;
+	border-radius: 5px;
+	margin: 10px;
+}
+
+/* ----------trending section---------- */
+.trending-section {
+	background: linear-gradient(to bottom, #0d1b4c, #000, #000, #000);
+	border-top: 3px solid red;
+	border-radius: 45%;
+	display: flex;
+	flex-direction: column;
+	padding: 10vw;
+	padding-top: 100px;
+	padding-bottom: 10px;
+}
+
+.trending-now {
+	font-size: 25px;
+	font-weight: 600;
+}
+
+.trending-cards-container {
+	display: flex;
+	overflow-x: scroll;
+	font-size: 40px;
+	color: black;
+}
+
+.trending-card {
+	position: relative;
+	height: 250px;
+	width: 180px;
+	flex-shrink: 0;
+	margin: 25px;
+	border-radius: 10px;
+	border: none;
+	background-size: cover;
+	background-position: center;
+}
+
+.number {
+	color: black;
+	position: absolute;
+	left: -30px;
+	bottom: -90px;
+	font-weight: 800;
+	font-size: 6rem;
+	-webkit-text-stroke: 2px white;
+}
+
+/* ----------Reasons-To-Join---------- */
+
+.reasons-to-join {
+	display: flex;
+	flex-direction: column;
+	padding: 10vw;
+	padding-top: 40px;
+}
+
+.reasons-text {
+	font-size: 25px;
+	font-weight: 600;
+}
+
+.reasons-card-container {
+	margin-top: 20px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	overflow-x: auto;
+}
+
+.reasons-card {
+	position: relative;
+	height: 300px;
+	width: 205px;
+	padding: 12px;
+	border-radius: 12px;
+	border: none;
+	background-color: purple;
+	background: linear-gradient(to bottom, #161f42, #251129);
+}
+
+h3 {
+	font-size: 22px;
+	font-weight: 600;
+}
+
+.trending-para {
+	color: rgb(148, 146, 146);
+}
+
+.svg-icons {
+	position: absolute;
+	right: 10px;
+	bottom: 5px;
+}
